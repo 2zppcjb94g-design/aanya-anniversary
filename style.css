@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #faf7f5;
+    color: #333;
+    line-height: 1.8;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url('hero.jpg') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    font-weight: 600;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.quote {
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+}
+
+.quote p {
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+.quote span {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.gallery {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 30px;
+}
+
+.photos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.photos img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.letter {
+    max-width: 800px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.letter h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+}
+
+.letter p {
+    margin-bottom: 20px;
+}
+
+.sign {
+    margin-top: 40px;
+    font-style: italic;
+}
